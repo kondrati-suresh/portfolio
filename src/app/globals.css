@@ -1,0 +1,89 @@
+@import "tailwindcss";
+
+:root {
+  --background: #070707;
+  --foreground: #f2f2f2;
+  --sand: #f2f2f2;
+  --muted: #8a8a8a;
+  --crimson: #d1141b;
+  --crimson-bright: #e01b24;
+  --crimson-deep: #4b090c;
+  --line: #1f1f1f;
+  --line-crimson: #3b1012;
+  --surface: #0a0a0a;
+  --card: #101010;
+  --footer: #2a0608;
+}
+
+@theme inline {
+  --color-background: var(--background);
+  --color-foreground: var(--foreground);
+  --font-sans: var(--font-sans);
+  --font-display: var(--font-display);
+  --font-serif: var(--font-serif);
+  --font-script: var(--font-script);
+}
+
+html {
+  scroll-behavior: smooth;
+  color-scheme: dark;
+}
+
+body {
+  background-color: var(--background);
+  color: var(--foreground);
+  font-family: var(--font-sans), ui-sans-serif, system-ui, sans-serif;
+  overflow-x: hidden;
+}
+
+::selection {
+  background-color: rgba(209, 20, 27, 0.38);
+  color: #ffffff;
+}
+
+.font-display-masthead {
+  font-family: var(--font-display), Georgia, serif;
+}
+
+.font-editorial-serif {
+  font-family: var(--font-serif), Georgia, serif;
+}
+
+.font-signature {
+  font-family: var(--font-script), cursive;
+}
+
+/* Vertical crimson-to-obsidian gradient for the giant PORTFOLIO backdrop */
+.text-crimson-masthead {
+  background: linear-gradient(180deg, #d1141b 0%, #7a0e13 58%, #1a0304 100%);
+  -webkit-background-clip: text;
+  background-clip: text;
+  color: transparent;
+}
+
+/* Studio vignette with subtle crimson ambient glow behind portrait */
+.hero-oxblood-glow {
+  background:
+    radial-gradient(
+      ellipse 56% 52% at 50% 42%,
+      rgba(155, 14, 21, 0.24) 0%,
+      rgba(55, 6, 9, 0.14) 48%,
+      rgba(7, 7, 7, 0) 78%
+    ),
+    radial-gradient(
+      ellipse 90% 85% at 50% 50%,
+      rgba(10, 10, 10, 0) 55%,
+      #050505 100%
+    );
+}
+
+/* Diagonal textured crimson surface matching the quote panel */
+.bg-crimson-panel {
+  background:
+    radial-gradient(
+      ellipse 80% 70% at 65% 45%,
+      rgba(131, 16, 22, 0.65) 0%,
+      rgba(53, 5, 7, 0.92) 70%
+    ),
+    linear-gradient(135deg, #2d0406 0%, #750d12 48%, #260305 100%);
+}
